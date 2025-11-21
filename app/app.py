@@ -346,7 +346,7 @@ def show_search_and_recommendations(netflix, youtube, countries):
 # ---------------------------------------
 
 def main():
-    st.title("AI-Powered Entertainment Explorer")
+    st.title("Global Entertainment Explorer")
     st.write(
         "A simple dashboard that compares Netflix and YouTube trends across different countries."
     )
